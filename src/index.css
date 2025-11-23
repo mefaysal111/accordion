@@ -1,0 +1,66 @@
+/* Overall container */
+.accordion {
+  width: 420px;
+  margin: 60px auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Each accordion section */
+.accordion-item {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+/* Button styling */
+.accord-button {
+  width: 100%;
+  padding: 15px 20px;
+  background: #e0e7ff; /* light indigo shade */
+  border: none;
+  outline: none;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1e3a8a;
+  border-radius: 10px 10px 0 0;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.accord-button:hover {
+  background: #c7d2fe;
+  transform: translateY(-2px);
+}
+
+.accord-button.active {
+  background: #6366f1; /* Indigo accent */
+  color: white;
+  transform: none;
+}
+
+/* Hidden/visible content area */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background: #f9fafb;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  padding: 0 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.accordion-content.open {
+  max-height: 200px;
+  padding: 15px 20px;
+}
+
+.accordion-content p {
+  margin: 0;
+  color: #374151;
+  line-height: 1.5;
+}
